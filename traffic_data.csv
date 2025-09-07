@@ -1,0 +1,5 @@
+location,latitude,longitude,vehicle_count,congestion_level
+Junction A,13.0827,80.2707,30,Medium
+Junction B,13.07,80.25,55,High
+Junction C,13.05,80.28,70,High
+Junction D,13.06,80.29,20,Low
